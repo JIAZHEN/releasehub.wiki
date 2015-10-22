@@ -8,4 +8,3 @@ ReleaseHub aims to be a system that will let us automate transitioning releases 
 - [Resubmit request](https://github.com/globaldev/releasehub/wiki/Resubmit-the-request)
 - [Dashboard](https://github.com/globaldev/releasehub/wiki/Dashboard)
 - [Ops actions](https://github.com/globaldev/releasehub/wiki/Ops-operations)
-- Slack integration
