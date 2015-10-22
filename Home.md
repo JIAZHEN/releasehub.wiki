@@ -9,4 +9,3 @@ ReleaseHub aims to be a system that will let us automate transitioning releases 
 - [Dashboard](https://github.com/globaldev/releasehub/wiki/Dashboard)
 - Ops operations
 - Slack integration
-- Environment status
