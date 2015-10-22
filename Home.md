@@ -4,7 +4,7 @@ ReleaseHub aims to be a system that will let us automate transitioning releases 
 
 ### Instructions
 - [Data structure overview](https://github.com/globaldev/releasehub/wiki/Data-structure-overview)
-- Make a release request
+- [Make a release request](https://github.com/globaldev/releasehub/wiki/Make-a-release-request)
 - Dashboard views
 - Ops operations
 - Slack integration
